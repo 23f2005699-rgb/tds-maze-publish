@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regional Revenue Report</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            padding: 40px 20px;
+            color: #1e293b;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+
+        h1 {
+            text-align: center;
+            color: #2563eb;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 25px;
+        }
+
+        th, td {
+            padding: 15px;
+            border: 1px solid #ddd;
+            text-align: center;
+        }
+
+        th {
+            background: #2563eb;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background: #f1f5f9;
+        }
+
+        .total {
+            font-weight: bold;
+            background: #dbeafe;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Regional Revenue Report</h1>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Region</th>
+                    <th>Revenue</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>East</td><td>1973</td></tr>
+                <tr><td>North</td><td>1894</td></tr>
+                <tr><td>South</td><td>1240</td></tr>
+                <tr><td>West</td><td>765</td></tr>
+                <tr class="total"><td>Total</td><td>5872</td></tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
